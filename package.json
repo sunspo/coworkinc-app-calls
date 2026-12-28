@@ -34,7 +34,7 @@
 		},
 		"sdk": "^1.0.0",
 		"isolated": true,
-		"repository": "coworkinc/plugin-app-calls"
+		"repository": "sunspo/coworkinc-app-calls"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*"
